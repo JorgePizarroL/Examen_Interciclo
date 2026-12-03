@@ -18,3 +18,6 @@ http://localhost:5000/pedido?cantidad=5&precio=2
 ## Comunicación
 Entrada recibe la cantidad y el precio por HTTP y envía los datos a procesador mediante POST. Procesador multiplica los valores y devuelve el subtotal. Entrada devuelve el resultado al cliente.
 
+## Detener
+
+    docker compose down
